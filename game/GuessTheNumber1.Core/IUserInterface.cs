@@ -1,4 +1,4 @@
-﻿namespace GuessTheNumber
+﻿ namespace GuessTheNumber
 {
     /// <summary>
     /// определяет контракт взаимодействия между игровым движком и пользовательским интерфейсом

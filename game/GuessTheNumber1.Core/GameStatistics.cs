@@ -65,5 +65,6 @@ namespace GuessTheNumber
             return $"min = {_minAttempts} max = {_maxAttempts} avg = {avg:F2}";
         }
     }
-}
 
+
+}

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GuessTheNumber.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca4a07bc02fb8628b9047c38c214a9c70f553331")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7789662c1efc7582cae55bb026f392e6375d5e35")]
 [assembly: System.Reflection.AssemblyProductAttribute("GuessTheNumber.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GuessTheNumber.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

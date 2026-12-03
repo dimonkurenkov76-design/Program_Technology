@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace GuessTheNumber
+﻿namespace GuessTheNumber
 {
     /// <summary>
     /// точка входа в приложение

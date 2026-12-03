@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\GuessTheNumber.Core\GuessTheNumber.Core.csproj" />
+    <ProjectReference Include="..\GuessTheNumber1.Core\GuessTheNumber.Core.csproj" />
   </ItemGroup>
 
 </Project>

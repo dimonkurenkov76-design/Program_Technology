@@ -29,8 +29,8 @@
             "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GuessTheNumber.Core.csproj": {
-                "projectPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GuessTheNumber.Core.csproj"
+              "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber1.Core\\GuessTheNumber.Core.csproj": {
+                "projectPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber1.Core\\GuessTheNumber.Core.csproj"
               }
             }
           }
@@ -89,14 +89,14 @@
         }
       }
     },
-    "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GuessTheNumber.Core.csproj": {
+    "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber1.Core\\GuessTheNumber.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GuessTheNumber.Core.csproj",
+        "projectUniqueName": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber1.Core\\GuessTheNumber.Core.csproj",
         "projectName": "GuessTheNumber.Core",
-        "projectPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GuessTheNumber.Core.csproj",
+        "projectPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber1.Core\\GuessTheNumber.Core.csproj",
         "packagesPath": "C:\\Users\\dimon\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\obj\\",
+        "outputPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber1.Core\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\dimon\\AppData\\Roaming\\NuGet\\NuGet.Config",
