@@ -52,12 +52,12 @@
                 int userNumber = _userInterface.UserNumber(_settings.MinNumb, _settings.MaxNumb);
 
                 if (userNumber > number)
-                    OnGuessEvaluated?.Invoke(userNumber,"Your number is greater");
+                    OnGuessEvaluated?.Invoke(userNumber,"Число боьлше загаданного");
                 else if (userNumber < number)
-                    OnGuessEvaluated?.Invoke(userNumber,"Your number is less");
+                    OnGuessEvaluated?.Invoke(userNumber,"Число меньше загаданного");
                 else
                 {
-                    OnGameWon?.Invoke(counter, "You win!");
+                    OnGameWon?.Invoke(counter, "ПОбедитель игры!");
                     win = true;
                     break;
                 }
