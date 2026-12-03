@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "oMxjBRY4znc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GuessTheNumber.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dimon\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\dimon\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\dimon\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}

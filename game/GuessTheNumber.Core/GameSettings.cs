@@ -9,11 +9,11 @@ namespace GuessTheNumber
     /// <summary>
     /// Перечисление доступных уровней сложности игры.
     /// </summary>
-    internal enum DifficultyLevel{Easy, Medium, Hard, Custom}
+    public enum DifficultyLevel{Easy, Medium, Hard, Custom}
     /// <summary>
     /// Хранит параметры текущей игровой сессии (диапазон чисел, лимит попыток и выбранную сложность).
     /// </summary>
-    internal class GameSettings
+    public class GameSettings
     {
         /// <summary>
         /// возращает минимальное значение диапозона

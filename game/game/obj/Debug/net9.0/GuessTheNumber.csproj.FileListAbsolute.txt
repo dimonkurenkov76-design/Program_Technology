@@ -29,3 +29,6 @@ C:\Users\dimon\source\repos\Program_Technology\game\game\bin\Debug\net9.0\GuessT
 C:\Users\dimon\source\repos\Program_Technology\game\game\obj\Debug\net9.0\GuessTheNumber.genruntimeconfig.cache
 C:\Users\dimon\source\repos\Program_Technology\game\game\obj\Debug\net9.0\ref\GuessTheNumber.dll
 C:\Users\dimon\source\repos\Program_Technology\game\game\obj\Debug\net9.0\GuessThe.333C5854.Up2Date
+C:\Users\dimon\source\repos\Program_Technology\game\game\bin\Debug\net9.0\GuessTheNumber.Core.dll
+C:\Users\dimon\source\repos\Program_Technology\game\game\bin\Debug\net9.0\GuessTheNumber.Core.pdb
+C:\Users\dimon\source\repos\Program_Technology\game\game\obj\Debug\net9.0\GuessTheNumber.csproj.AssemblyReference.cache

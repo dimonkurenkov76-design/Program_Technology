@@ -2,7 +2,7 @@
 {
     /// <summary>
     /// Игровой движок, инкапсулирующий логику загадывания числа, проверки ответов и генерации событий хода игры.    /// </summary>
-    internal class GameEngine
+    public class GameEngine
     {
         private readonly IUserInterface _userInterface;
         private readonly Random _rnd = new Random();
@@ -52,7 +52,7 @@
                 int userNumber = _userInterface.UserNumber(_settings.MinNumb, _settings.MaxNumb);
 
                 if (userNumber > number)
-                    OnGuessEvaluated?.Invoke(userNumber,"Число боьлше загаданного");
+                    OnGuessEvaluated?.Invoke(userNumber,"Число больше загаданного");
                 else if (userNumber < number)
                     OnGuessEvaluated?.Invoke(userNumber,"Число меньше загаданного");
                 else

@@ -1,0 +1,13 @@
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\bin\Debug\net10.0\GuessTheNumber.Core.deps.json
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\bin\Debug\net10.0\GuessTheNumber.Core.dll
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\bin\Debug\net10.0\GuessTheNumber.Core.pdb
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.AssemblyInfoInputs.cache
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.AssemblyInfo.cs
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.csproj.CoreCompileInputs.cache
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.sourcelink.json
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.dll
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\refint\GuessTheNumber.Core.dll
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessTheNumber.Core.pdb
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\ref\GuessTheNumber.Core.dll
+C:\Users\dimon\source\repos\Program_Technology\game\GuessTheNumber.Core\obj\Debug\net10.0\GuessThe.EAF1EDE3.Up2Date

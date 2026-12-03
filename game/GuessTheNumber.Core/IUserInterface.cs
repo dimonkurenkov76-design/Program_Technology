@@ -3,7 +3,7 @@
     /// <summary>
     /// определяет контракт взаимодействия между игровым движком и пользовательским интерфейсом
     /// </summary>
-    internal interface IUserInterface
+    public interface IUserInterface
     {
         /// <summary>
         /// Методот выводит сообщение игрока

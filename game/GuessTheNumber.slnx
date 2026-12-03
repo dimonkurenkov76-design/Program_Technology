@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="game/GuessTheNumber.csproj" />
+  <Project Path="GuessTheNumber.Core/GuessTheNumber.Core.csproj" Id="c96ca10a-4183-4457-9a09-e7b7d28973db" />
 </Solution>

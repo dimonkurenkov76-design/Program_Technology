@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\game\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|solutionrelative:game\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\guessthenumber.core\\iuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|solutionrelative:guessthenumber.core\\iuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\game\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|solutionrelative:game\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\guessthenumber.core\\gamestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|solutionrelative:guessthenumber.core\\gamestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\game\\gamestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|solutionrelative:game\\gamestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\guessthenumber.core\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|solutionrelative:guessthenumber.core\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\guessthenumber.core\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96CA10A-4183-4457-9A09-E7B7D28973DB}|GuessTheNumber.Core\\GuessTheNumber.Core.csproj|solutionrelative:guessthenumber.core\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\game\\programms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\game\\consoleuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|solutionrelative:game\\consoleuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|c:\\users\\dimon\\source\\repos\\program_technology\\game\\game\\iuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75754868-E1C6-0BE5-9555-44FFEFD66C18}|game\\GuessTheNumber.csproj|solutionrelative:game\\iuserinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,27 +58,69 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GameStatistics.cs",
-              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\GameStatistics.cs",
-              "RelativeDocumentMoniker": "game\\GameStatistics.cs",
-              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\GameStatistics.cs",
-              "RelativeToolTip": "game\\GameStatistics.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAgwDYAAAA4AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "IUserInterface.cs",
+              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\IUserInterface.cs",
+              "RelativeDocumentMoniker": "GuessTheNumber.Core\\IUserInterface.cs",
+              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\IUserInterface.cs",
+              "RelativeToolTip": "GuessTheNumber.Core\\IUserInterface.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA9wCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T14:49:48.12Z",
+              "WhenOpened": "2026-12-03T03:31:03.384Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GameStatistics.cs",
+              "RelativeDocumentMoniker": "GuessTheNumber.Core\\GameStatistics.cs",
+              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GameStatistics.cs",
+              "RelativeToolTip": "GuessTheNumber.Core\\GameStatistics.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T03:30:48.153Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameSettings.cs",
+              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GameSettings.cs",
+              "RelativeDocumentMoniker": "GuessTheNumber.Core\\GameSettings.cs",
+              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GameSettings.cs",
+              "RelativeToolTip": "GuessTheNumber.Core\\GameSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T03:30:38.387Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "GameEngine.cs",
+              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GameEngine.cs",
+              "RelativeDocumentMoniker": "GuessTheNumber.Core\\GameEngine.cs",
+              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\GuessTheNumber.Core\\GameEngine.cs",
+              "RelativeToolTip": "GuessTheNumber.Core\\GameEngine.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T03:30:25.321Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Programms.cs",
               "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\Programms.cs",
               "RelativeDocumentMoniker": "game\\Programms.cs",
               "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\Programms.cs",
               "RelativeToolTip": "game\\Programms.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-09T16:56:21.961Z",
               "EditorCaption": "",
@@ -86,35 +128,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "GameSettings.cs",
-              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\GameSettings.cs",
-              "RelativeDocumentMoniker": "game\\GameSettings.cs",
-              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\GameSettings.cs",
-              "RelativeToolTip": "game\\GameSettings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T00:58:28.119Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GameEngine.cs",
-              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\GameEngine.cs",
-              "RelativeDocumentMoniker": "game\\GameEngine.cs",
-              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\GameEngine.cs*",
-              "RelativeToolTip": "game\\GameEngine.cs*",
-              "ViewState": "AgIAACEAAAAAAAAAAAAIwDwAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T22:46:47.612Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ConsoleUserInterface.cs",
               "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\ConsoleUserInterface.cs",
               "RelativeDocumentMoniker": "game\\ConsoleUserInterface.cs",
@@ -123,19 +137,6 @@
               "ViewState": "AgIAAGYAAAAAAAAAAAAowDMAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-12T20:28:10.466Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IUserInterface.cs",
-              "DocumentMoniker": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\IUserInterface.cs",
-              "RelativeDocumentMoniker": "game\\IUserInterface.cs",
-              "ToolTip": "C:\\Users\\dimon\\source\\repos\\Program_Technology\\game\\game\\IUserInterface.cs",
-              "RelativeToolTip": "game\\IUserInterface.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwA4AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T21:44:34.174Z",
               "OwnerCaption": "%2"
             }
           ]

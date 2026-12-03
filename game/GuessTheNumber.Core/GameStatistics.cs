@@ -10,7 +10,7 @@ namespace GuessTheNumber
     /// <summary>
     /// Отвечает за подсчёт статистики текущей сессии и сохранение результатов игроков в текстовый файл.
     /// </summary>
-    internal class GameStatistics
+    public class GameStatistics
     {
         /// <summary>
         /// минимальное значение попыток
